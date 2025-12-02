@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "services": "Services",
+    "work": "Work",
+    "testimonials": "Testimonials",
+    "about": "About",
+    "blog": "Blog"
+  },
+  "hero": {
+    "title": "Grow your business,\nmaster every move.",
+    "description": "Helping businesses thrive with innovative digital strategies, creative solutions, and measurable outcomes.",
+    "bookCall": "Book a call",
+    "learnMore": "Learn more",
+    "contactUs": "Contact us"
+  },
+  "metadata": {
+    "title": "My Portfolio",
+    "description": "Welcome to my work"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Passionate Developer & Digital Strategist",
+    "description1": "I'm a dedicated professional with a passion for creating innovative digital solutions that drive business growth. With years of experience in web development and digital strategy, I help businesses transform their online presence and achieve measurable results.",
+    "description2": "My approach combines technical expertise with creative problem-solving, ensuring that every project delivers both aesthetic appeal and functional excellence. I believe in building long-term partnerships with clients, focusing on understanding their unique needs and delivering tailored solutions.",
+    "experienceYears": "5+",
+    "experienceLabel": "Years Experience",
+    "projectsCount": "50+",
+    "projectsLabel": "Projects Completed",
+    "cta": "Get In Touch",
+    "imageAlt": "About me"
+  },
+  "work": {
+    "title": "My Work",
+    "subtitle": "Showcasing innovative projects built with React and Next.js",
+    "viewProject": "View Project",
+    "clientHighlight": "Client highlight",
+    "carpentry": {
+      "title": "Carpentry Shop Website",
+      "description": "A bespoke site for an Israeli carpentry shop that showcases services, past builds, and booking details. Built with Next.js, React, Tailwind CSS, and subtle motion to highlight craftsmanship.",
+      "testimonial": "George treated our carpentry shop like his own brand. The new site already brings in higher-quality leads.",
+      "client": "Shlomi Nagar · Owner, Carpentry Shop"
+    },
+    "carpro": {
+      "title": "Carpro CRM",
+      "description": "A comprehensive CRM system for car dealerships featuring vehicle inventory management, customer tracking, sales pipeline, and dashboard analytics. Built with React, Next.js, and TypeScript for robust performance."
+    },
+    "project1": {
+      "title": "E-Commerce Platform",
+      "description": "A modern, full-featured e-commerce platform with shopping cart, payment integration, and admin dashboard. Built with Next.js for optimal performance and SEO."
+    },
+    "project2": {
+      "title": "Social Media Dashboard",
+      "description": "A comprehensive social media management dashboard with real-time analytics, content scheduling, and multi-platform integration. Features responsive design and real-time updates."
+    },
+    "project3": {
+      "title": "Task Management App",
+      "description": "A collaborative task management application with real-time collaboration, drag-and-drop functionality, and team workspaces. Built with React and Next.js for seamless user experience."
+    },
+    "project4": {
+      "title": "Portfolio Website",
+      "description": "A beautiful, responsive portfolio website showcasing projects and skills. Features smooth animations, dark mode, and optimized performance using Next.js static generation."
+    }
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's discuss your next project. I'm always open to new opportunities and collaborations.",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "addressLabel": "Address",
+    "responseTime": "Quick Response",
+    "responseTimeDesc": "I typically respond within 24 hours",
+    "followMe": "Follow Me",
+    "sendMessage": "Send a Message",
+    "formName": "Name",
+    "formNamePlaceholder": "Your name",
+    "formEmail": "Email",
+    "formEmailPlaceholder": "your.email@example.com",
+    "formMessage": "Message",
+    "formMessagePlaceholder": "Tell me about your project...",
+    "sendButton": "Send Message",
+    "sending": "Sending...",
+    "successMessage": "Message sent successfully! I'll get back to you soon.",
+    "errorMessage": "Failed to send message. Please try again or contact me directly."
+  },
+  "testimonials": {
+    "title": "What People Say",
+    "subtitle": "Read what clients and visitors have to say about working with me",
+    "happyClients": "Happy Clients",
+    "averageRating": "Average Rating",
+    "projects": "Projects",
+    "satisfaction": "Satisfaction Rate",
+    "testimonial1": {
+      "name": "Sarah Johnson",
+      "role": "CEO",
+      "company": "TechStart Inc.",
+      "text": "Working with George was an absolute pleasure. His attention to detail and technical expertise helped us launch our product ahead of schedule. The website he built exceeded all our expectations!"
+    },
+    "testimonial2": {
+      "name": "Michael Chen",
+      "role": "Marketing Director",
+      "company": "Digital Solutions",
+      "text": "George's portfolio website caught our attention immediately. His design sense and development skills are top-notch. He delivered a beautiful, responsive site that perfectly represents our brand."
+    },
+    "testimonial3": {
+      "name": "Emily Rodriguez",
+      "role": "Founder",
+      "company": "Creative Agency",
+      "text": "I was impressed by George's professionalism and creativity. He transformed our vision into a stunning reality. The website is not only beautiful but also performs exceptionally well. Highly recommended!"
+    },
+    "testimonial4": {
+      "name": "David Thompson",
+      "role": "Product Manager",
+      "company": "Innovate Labs",
+      "text": "George's React and Next.js expertise is evident in every project. He built our e-commerce platform with incredible attention to detail. The site is fast, secure, and user-friendly. Outstanding work!"
+    },
+    "testimonial5": {
+      "name": "Lisa Anderson",
+      "role": "Business Owner",
+      "company": "Boutique Store",
+      "text": "As someone who visited George's portfolio, I was so impressed that I reached out for a project. He delivered beyond expectations. Professional, responsive, and incredibly talented. Thank you!"
+    },
+    "testimonial6": {
+      "name": "James Wilson",
+      "role": "CTO",
+      "company": "StartupHub",
+      "text": "George's portfolio showcases his skills perfectly. After seeing his work, we knew he was the right developer for our project. He delivered a modern, scalable solution that we're proud of. Excellent!"
+    }
+  }
+}
+
+

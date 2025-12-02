@@ -1,0 +1,108 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sidebarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="#ffffff"/>
+  
+  <!-- Left Sidebar -->
+  <rect x="0" y="0" width="200" height="600" fill="url(#sidebarGrad)"/>
+  
+  <!-- Carpro CRM Title -->
+  <text x="100" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">Carpro CRM</text>
+  
+  <!-- Navigation Items -->
+  <text x="20" y="80" font-family="Arial, sans-serif" font-size="16" fill="#ffffff">Dashboard</text>
+  <text x="20" y="110" font-family="Arial, sans-serif" font-size="16" fill="#ffffff">Customers</text>
+  <text x="20" y="140" font-family="Arial, sans-serif" font-size="16" fill="#60a5fa">Cars</text>
+  <text x="20" y="170" font-family="Arial, sans-serif" font-size="16" fill="#ffffff">Sales</text>
+  
+  <!-- Main Content Area -->
+  <rect x="200" y="0" width="600" height="600" fill="#f8fafc"/>
+  
+  <!-- Vehicle Inventory Title -->
+  <text x="220" y="50" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1f2937">Vehicle Inventory</text>
+  
+  <!-- Search Bar -->
+  <rect x="500" y="25" width="280" height="40" rx="8" fill="#e5e7eb" stroke="#d1d5db" stroke-width="1"/>
+  <circle cx="520" cy="45" r="8" fill="#9ca3af"/>
+  <line x1="515" y1="45" x2="525" y2="45" stroke="#ffffff" stroke-width="2"/>
+  <line x1="520" y1="40" x2="520" y2="50" stroke="#ffffff" stroke-width="2"/>
+  <text x="540" y="50" font-family="Arial, sans-serif" font-size="14" fill="#6b7280">Search Vehicles...</text>
+  
+  <!-- Vehicle Grid -->
+  <g transform="translate(220, 80)">
+    <!-- Row 1 -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="120" height="140" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="10" y="10" width="100" height="80" rx="4" fill="#f3f4f6"/>
+      <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Toyota Corolla</text>
+    </g>
+    <g transform="translate(140, 0)">
+      <rect x="0" y="0" width="120" height="140" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="10" y="10" width="100" height="80" rx="4" fill="#f3f4f6"/>
+      <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Honda Civic</text>
+    </g>
+    <g transform="translate(280, 0)">
+      <rect x="0" y="0" width="120" height="140" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="10" y="10" width="100" height="80" rx="4" fill="#f3f4f6"/>
+      <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Ford Mustang</text>
+    </g>
+    <g transform="translate(420, 0)">
+      <rect x="0" y="0" width="120" height="140" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="10" y="10" width="100" height="80" rx="4" fill="#f3f4f6"/>
+      <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Chevrolet Camaro</text>
+    </g>
+    
+    <!-- Row 2 -->
+    <g transform="translate(0, 160)">
+      <rect x="0" y="0" width="120" height="140" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="10" y="10" width="100" height="80" rx="4" fill="#f3f4f6"/>
+      <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">BMW 3 Series</text>
+    </g>
+    <g transform="translate(140, 160)">
+      <rect x="0" y="0" width="120" height="140" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="10" y="10" width="100" height="80" rx="4" fill="#4b5563"/>
+      <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Audi A4</text>
+    </g>
+    <g transform="translate(280, 160)">
+      <rect x="0" y="0" width="120" height="140" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="10" y="10" width="100" height="80" rx="4" fill="#f3f4f6"/>
+      <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Mercedes C-Class</text>
+    </g>
+    <g transform="translate(420, 160)">
+      <rect x="0" y="0" width="120" height="140" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="10" y="10" width="100" height="80" rx="4" fill="#ef4444"/>
+      <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Nissan Altima</text>
+    </g>
+    
+    <!-- Row 3 -->
+    <g transform="translate(0, 320)">
+      <rect x="0" y="0" width="120" height="140" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="10" y="10" width="100" height="80" rx="4" fill="#4b5563"/>
+      <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Hyundai Elantra</text>
+    </g>
+    <g transform="translate(140, 320)">
+      <rect x="0" y="0" width="120" height="140" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="10" y="10" width="100" height="80" rx="4" fill="#f3f4f6"/>
+      <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Kia Optima</text>
+    </g>
+    <g transform="translate(280, 320)">
+      <rect x="0" y="0" width="120" height="140" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="10" y="10" width="100" height="80" rx="4" fill="#f3f4f6"/>
+      <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Volkswagen Passat</text>
+    </g>
+    <g transform="translate(420, 320)">
+      <rect x="0" y="0" width="120" height="140" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="10" y="10" width="100" height="80" rx="4" fill="#9ca3af"/>
+      <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Subaru Impreza</text>
+    </g>
+  </g>
+</svg>
+
+
+
